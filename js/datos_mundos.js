@@ -81,7 +81,7 @@ const MUNDOS_DATA = [
     tipo: "Dimensión etérea",
     descripcion_breve: "El reino de las esferas superiores, el orden sagrado y la justicia etérea.",
     historia_o_lore: "Los seres celestiales son subordinados del Hacedor de todo. Al principio no existían diferencias entre ellos; las categorías fueron apareciendo con el tiempo: primero con la creación de los humanos, y después con la corrupción de uno de los suyos: Itzal.",
-    reglas_de_magia: "Por regla general no ven la magia pero sí perciben su presencia. Los nemori detectan inmediatamente su naturaleza celestial. Los humanos los olvidan fácilmente a menos que les den su nombre completo. La magia no les afecta, aunque sí puede causarles dolor.",
+    reglas_de_magia: "Por regla general no ven la magia pero sí perciben su presencia. Los nemori detectan inmediatamente su naturaleza celestial. Los humanos los olvidan fácilmente a menos que les den su nombre completo. Por regla general la magia les afecta dependiendo de su tipo y cantidad.",
     desbloqueado: 1, 
     revelado_en: "Libro 2",
     imagen_fondo: "imagenes_principal/mundos/celestial_bg.jpg",
@@ -115,7 +115,7 @@ const MUNDOS_DATA = [
         tipo: "Orden Celestial", 
         descripcion_breve: "Protectores asignados al plano terrenal.",
         historia_o_lore: "Son creados y enviados cada vez que nace una persona, por lo que toda su existencia transcurre en la Tierra. Sus poderes son limitados y no tienen permitido alejarse de su humano. Tienen una conexión completa con el ser que cuidan: cuando este se encuentra en peligro pueden influir parcialmente en sus decisiones, dentro de los límites del libre albedrío.",
-        reglas_de_magia: "La magia no los afecta. No tienen permitido aparecer ante los humanos.",
+        reglas_de_magia: "Son los unicos seres celestiales que si pueden ver la magia aunque no distinguen los diferentes tipos y no los afecta. No tienen permitido aparecer ante los humanos.",
         imagen_fondo: "imagenes_principal/mundos/guardianes.jpg", 
         desbloqueado: 2 
       },
